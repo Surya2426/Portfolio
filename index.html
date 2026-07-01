@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surya S | Mechatronics Engineer & Data Analyst Portfolio</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description"
+        content="Professional portfolio of Surya S, a Mechatronics Engineering graduate and Data Analyst. Specialized in mechanical systems, automation, embedded systems, Power BI, SQL, and Excel.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Dynamic Canvas / Background Effect -->
+    <div class="bg-grid-overlay"></div>
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo" id="nav-logo">
+                SURYA<span class="logo-dot">.</span>S
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn btn-primary btn-sm">Let's Connect</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge">
+                        <span class="badge-dot"></span> Available for Opportunities
+                    </div>
+                    <h1 class="hero-title">
+                        Bridging <span class="text-gradient-cyan">Engineering</span> & <span
+                            class="text-gradient-green">Data Analytics</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Hi, I'm Surya S, a <span id="typed-text" class="typed-text">Mechatronics Engineer</span><span
+                            class="typed-cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Mechatronics Engineering graduate with strong technical fundamentals in automation and embedded
+                        systems, combined with analytical expertise in Power BI, SQL, and advanced Excel. I build smart
+                        hardware solutions and turn complex data into actionable business intelligence.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-gradient">
+                            View My Work <i class="fa-solid fa-arrow-right icon-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            Get In Touch
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <span class="socials-label">Connect:</span>
+                        <a href="https://www.linkedin.com/in/surya-s-730993317/" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn Profile" id="hero-linkedin">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Surya2426" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub Profile" id="hero-github">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="mailto:suryaaa2624@gmail.com" aria-label="Send Email">
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="visual-wrapper">
+                        <!-- Abstract Mechatronics & Data SVG Graphic -->
+                        <svg class="interactive-svg" viewBox="0 0 500 500" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <!-- Outer Orbit -->
+                            <circle class="orbit-path" cx="250" cy="250" r="180" stroke="rgba(0, 240, 255, 0.15)"
+                                stroke-width="2" stroke-dasharray="10 5" />
+                            <!-- Inner Orbit -->
+                            <circle class="orbit-path" cx="250" cy="250" r="120" stroke="rgba(16, 185, 129, 0.15)"
+                                stroke-width="2" stroke-dasharray="5 5" />
+
+                            <!-- Rotating Gear SVG (Mechatronics Theme) -->
+                            <g class="gear-group">
+                                <path class="gear-mesh"
+                                    d="M250,190 C216.86,190 190,216.86 190,250 C190,283.14 216.86,310 250,310 C283.14,310 310,283.14 310,250 C310,216.86 283.14,190 250,190 Z"
+                                    stroke="url(#gradient-cyan)" stroke-width="4" stroke-dasharray="25 5" />
+                                <circle cx="250" cy="250" r="45" stroke="rgba(0, 240, 255, 0.3)" stroke-width="2" />
+                                <circle cx="250" cy="250" r="20" fill="url(#gradient-green-cyan)" />
+                            </g>
+
+                            <!-- Data Node Lines (Data Theme) -->
+                            <line class="data-line line-1" x1="250" y1="250" x2="380" y2="130"
+                                stroke="url(#gradient-green)" stroke-width="2" />
+                            <line class="data-line line-2" x1="250" y1="250" x2="110" y2="180"
+                                stroke="url(#gradient-cyan)" stroke-width="2" />
+                            <line class="data-line line-3" x1="250" y1="250" x2="310" y2="390"
+                                stroke="url(#gradient-cyan)" stroke-width="2" />
+                            <line class="data-line line-4" x1="250" y1="250" x2="160" y2="360"
+                                stroke="url(#gradient-green)" stroke-width="2" />
+
+                            <!-- Animated Nodes -->
+                            <g class="node-group">
+                                <circle class="data-node node-cyan" cx="380" cy="130" r="10" fill="#00f0ff" />
+                                <circle class="data-node-pulse" cx="380" cy="130" r="18" stroke="#00f0ff"
+                                    stroke-width="1" />
+
+                                <circle class="data-node node-green" cx="110" cy="180" r="8" fill="#10b981" />
+
+                                <circle class="data-node node-green" cx="310" cy="390" r="12" fill="#10b981" />
+                                <circle class="data-node-pulse" cx="310" cy="390" r="20" stroke="#10b981"
+                                    stroke-width="1" />
+
+                                <circle class="data-node node-cyan" cx="160" cy="360" r="7" fill="#00f0ff" />
+                            </g>
+
+                            <!-- Gradients Definition -->
+                            <defs>
+                                <linearGradient id="gradient-cyan" x1="190" y1="250" x2="310" y2="250"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00f0ff" />
+                                    <stop offset="100%" stop-color="#0072ff" />
+                                </linearGradient>
+                                <linearGradient id="gradient-green" x1="250" y1="250" x2="380" y2="130"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#10b981" />
+                                    <stop offset="100%" stop-color="#059669" />
+                                </linearGradient>
+                                <linearGradient id="gradient-green-cyan" x1="230" y1="230" x2="270" y2="270"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00f0ff" />
+                                    <stop offset="100%" stop-color="#10b981" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+
+                        <!-- Mini Dashboard Elements Floating -->
+                        <div class="floating-card card-excel">
+                            <i class="fa-regular fa-file-excel icon"></i>
+                            <div class="details">
+                                <span class="title">Excel Insights</span>
+                                <span class="value">Pivot, XLOOKUP</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-bi">
+                            <i class="fa-solid fa-chart-column icon"></i>
+                            <div class="details">
+                                <span class="title">Power BI</span>
+                                <span class="value">DAX & Models</span>
+                            </div>
+                        </div>
+                        <div class="floating-card card-arduino">
+                            <i class="fa-solid fa-microchip icon"></i>
+                            <div class="details">
+                                <span class="title">Embedded</span>
+                                <span class="value">Arduino / C</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">The Engineering & Data Mindset</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <p class="about-lead">
+                            I am a Mechatronics Engineering graduate with a unique blend of mechanical systems design,
+                            industrial automation, and data analytics.
+                        </p>
+                        <p class="about-body">
+                            My engineering background provides me with strong problem-solving capabilities, spatial
+                            reasoning, and system architecture fundamentals. Driven by curiosity, I expanded my skills
+                            into Data Analytics and business intelligence tools. I specialize in leveraging data (SQL,
+                            Python) and visualization (Power BI, Excel) to make engineering workflows, operational
+                            processes, and business systems smarter and more efficient.
+                        </p>
+
+                        <div class="education-timeline">
+                            <h3 class="subsection-title"><i class="fa-solid fa-graduation-cap icon-left"></i> Education
+                            </h3>
+
+                            <div class="edu-item">
+                                <div class="edu-year">2022 - 2026</div>
+                                <div class="edu-details">
+                                    <h4 class="edu-degree">Bachelor of Engineering in Mechatronics</h4>
+                                    <p class="edu-school">Hindusthan College of Engineering and Technology, Tamil Nadu,
+                                        India</p>
+                                    <div class="edu-score"><span class="score-badge">CGPA: 8.4</span></div>
+                                </div>
+                            </div>
+
+                            <div class="edu-item">
+                                <div class="edu-year">2021 - 2022</div>
+                                <div class="edu-details">
+                                    <h4 class="edu-degree">Class XII (Computer Science)</h4>
+                                    <p class="edu-school">Holy Cross Matriculation Higher Secondary School, Tamil Nadu,
+                                        India</p>
+                                    <div class="edu-score"><span class="score-badge">Score: 72.2%</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-content">
+                        <!-- Value proposition cards -->
+                        <div class="val-card">
+                            <div class="val-icon cyan"><i class="fa-solid fa-gears"></i></div>
+                            <h4 class="val-title">Multidisciplinary Engineering</h4>
+                            <p class="val-desc">Foundational knowledge in mechanical design (SolidWorks), electric
+                                circuits, sensors, and microcontrollers for full-cycle prototype development.</p>
+                        </div>
+
+                        <div class="val-card">
+                            <div class="val-icon green"><i class="fa-solid fa-chart-line"></i></div>
+                            <h4 class="val-title">Analytical Capabilities</h4>
+                            <p class="val-desc">Proven skills in organizing messy datasets, executing SQL queries,
+                                building DAX relational models, and designing comprehensive dashboards.</p>
+                        </div>
+
+                        <div class="val-card">
+                            <div class="val-icon blue"><i class="fa-solid fa-arrows-spin"></i></div>
+                            <h4 class="val-title">Lean & Quality Concepts</h4>
+                            <p class="val-desc">Trained in core manufacturing principles like Lean production, 5S
+                                methodologies, and Kaizen for continuous operational improvement.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Skills Dashboard -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Expertise</span>
+                    <h2 class="section-title">Core Skills Dashboard</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Tabs navigation -->
+                <div class="skills-tabs">
+                    <button class="tab-btn active" data-tab="analytics">
+                        <i class="fa-solid fa-database icon-left"></i> Data & Analytics
+                    </button>
+                    <button class="tab-btn" data-tab="engineering">
+                        <i class="fa-solid fa-microchip icon-left"></i> Mechatronics & Automation
+                    </button>
+                    <button class="tab-btn" data-tab="programming">
+                        <i class="fa-solid fa-code icon-left"></i> Programming & Tools
+                    </button>
+                </div>
+
+                <!-- Tab Panels Container -->
+                <div class="skills-panels-container">
+
+                    <!-- Panel 1: Data & Analytics -->
+                    <div class="skills-panel active" id="tab-analytics">
+                        <div class="panel-grid">
+                            <div class="panel-info">
+                                <h3 class="panel-title">Data Analytics & Business Intelligence</h3>
+                                <p class="panel-desc">Transforming raw transactional and performance metrics into clean
+                                    models and actionable analytics reports to support strategic decision making.</p>
+                                <ul class="skill-bullets">
+                                    <li><i class="fa-solid fa-circle-check text-green icon-left"></i> Relational
+                                        database design & schema planning</li>
+                                    <li><i class="fa-solid fa-circle-check text-green icon-left"></i> DAX formulas &
+                                        custom calculations in Power BI</li>
+                                    <li><i class="fa-solid fa-circle-check text-green icon-left"></i> Power Query data
+                                        cleaning and ETL pipeline tasks</li>
+                                    <li><i class="fa-solid fa-circle-check text-green icon-left"></i> Business reports,
+                                        pivot tables, data validations</li>
+                                </ul>
+                            </div>
+                            <div class="panel-bars">
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Microsoft Excel <small>(Pivot, XLOOKUP, Data
+                                                Validation)</small></span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-green" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Power BI <small>(DAX, Modeling, Relationship
+                                                Management)</small></span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-green" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">SQL Database Queries <small>(MySQL joins, filters,
+                                                aggregation)</small></span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-green" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 2: Mechatronics & Automation -->
+                    <div class="skills-panel" id="tab-engineering">
+                        <div class="panel-grid">
+                            <div class="panel-info">
+                                <h3 class="panel-title">Mechatronics & Automation Systems</h3>
+                                <p class="panel-desc">Designing, modeling, and coding feedback control loops,
+                                    microcontrollers, and electrical subsystems for automation prototypes.</p>
+                                <ul class="skill-bullets">
+                                    <li><i class="fa-solid fa-circle-check text-cyan icon-left"></i> SolidWorks
+                                        mechanical assembly & detail drafting</li>
+                                    <li><i class="fa-solid fa-circle-check text-cyan icon-left"></i> Sensor integrations
+                                        & signal processing</li>
+                                    <li><i class="fa-solid fa-circle-check text-cyan icon-left"></i> Arduino
+                                        microcontroller rapid prototyping</li>
+                                    <li><i class="fa-solid fa-circle-check text-cyan icon-left"></i> Mechanical
+                                        maintenance, plant layout & Lean 5S</li>
+                                </ul>
+                            </div>
+                            <div class="panel-bars">
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Embedded Systems & Arduino</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-cyan" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">SolidWorks (3D Modeling & CAD)</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-cyan" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Industrial Automation (PLC Basics & Sensors)</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-cyan" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Panel 3: Programming & Tools -->
+                    <div class="skills-panel" id="tab-programming">
+                        <div class="panel-grid">
+                            <div class="panel-info">
+                                <h3 class="panel-title">Programming Languages & Software Ecosystem</h3>
+                                <p class="panel-desc">Writing clean logical scripts, designing algorithms, and using
+                                    advanced IDEs to build analysis tools and automation code.</p>
+                                <ul class="skill-bullets">
+                                    <li><i class="fa-solid fa-circle-check text-blue icon-left"></i> Python scripting &
+                                        automated data generators (Faker)</li>
+                                    <li><i class="fa-solid fa-circle-check text-blue icon-left"></i> Embedded C logic
+                                        for microcontrollers</li>
+                                    <li><i class="fa-solid fa-circle-check text-blue icon-left"></i> Visual programming
+                                        structures in LabVIEW</li>
+                                    <li><i class="fa-solid fa-circle-check text-blue icon-left"></i> Collaborative
+                                        version control using Git & VS Code</li>
+                                </ul>
+                            </div>
+                            <div class="panel-bars">
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Python Programming</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-blue" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">Embedded C / C</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-blue" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-progress-bar">
+                                    <div class="bar-info">
+                                        <span class="skill-name">LabVIEW & IDEs (VS Code, MPLAB, Arduino)</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="bar-track">
+                                        <div class="bar-fill fill-blue" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Certifications block inside skills -->
+                <div class="certifications-container">
+                    <h3 class="subsection-title text-center"><i class="fa-solid fa-award icon-left"></i> Notable
+                        Certifications</h3>
+                    <div class="certs-grid">
+                        <div class="cert-card">
+                            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Product Design and Manufacturing</h4>
+                                <p class="cert-issuer">NPTEL | Elite Category</p>
+                                <span class="cert-date">Jan - Apr 2025</span>
+                            </div>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon"><i class="fa-solid fa-certificate"></i></div>
+                            <div class="cert-details">
+                                <h4 class="cert-title">Educational Leadership</h4>
+                                <p class="cert-issuer">NPTEL</p>
+                                <span class="cert-date">Jul - Oct 2025</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Internship Experience Timeline -->
+        <section class="experience section" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Journey</span>
+                    <h2 class="section-title">Internship Experience</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Line -->
+                    <div class="timeline-line"></div>
+
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot dot-green"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="time-period bg-green">May 2026 – Present</span>
+                                <h3 class="role-title">Data Analyst Intern</h3>
+                                <h4 class="company-name">Bdreamz Global Solutions <span class="location">| Chennai,
+                                        Tamil Nadu</span></h4>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Analyzed <strong>500+ student records</strong> using Microsoft Excel, SQL, and
+                                        Power BI to identify performance trends, attendance patterns, and actionable
+                                        insights.</li>
+                                    <li>Built interactive <strong>Power BI dashboards</strong> and reports mapping
+                                        relational metrics to present key statistics clearly to management.</li>
+                                    <li>Collaborated with teams to clean and preprocess raw student records, improving
+                                        data parsing efficiency.</li>
+                                </ul>
+                            </div>
+                            <div class="timeline-tech-tags">
+                                <span class="tech-tag">Microsoft Excel</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">Power BI</span>
+                                <span class="tech-tag">Data Visualisation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot dot-cyan"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <span class="time-period bg-cyan">Jul 2024 – Jul 2024</span>
+                                <h3 class="role-title">Mechanical Maintenance Intern</h3>
+                                <h4 class="company-name">Steel Authority of India – Salem Steel Plant <span
+                                        class="location">| Salem, Tamil Nadu</span></h4>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Observed and actively supported preventive mechanical maintenance and inspection
+                                        activities across multiple departments in a large-scale hot/cold steel rolling
+                                        manufacturing environment.</li>
+                                    <li>Collaborated with senior engineers to understand industrial safety workflows,
+                                        mechanical layout schematics, and equipment maintenance schedules.</li>
+                                    <li>Authored daily operational observation logs and presented findings to plant
+                                        supervisors, refining technical documentation capabilities.</li>
+                                </ul>
+                            </div>
+                            <div class="timeline-tech-tags">
+                                <span class="tech-tag">Mechanical Systems</span>
+                                <span class="tech-tag">Industrial Maintenance</span>
+                                <span class="tech-tag">Safety Protocols</span>
+                                <span class="tech-tag">Lean 5S</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Featured Work</span>
+                    <h2 class="section-title">Engineering & Analytics Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1: Mechatronics -->
+                    <div class="project-card card-cyan">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-motorcycle project-icon"></i>
+                            <div class="project-badge">Mechatronics / Arduino</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Autonomous Two-Wheeler Side Stand Control System</h3>
+                            <p class="project-description">
+                                Designed and developed an Arduino-based automatic side stand retraction and locking
+                                system to prevent accidents caused by riders forgetting to retract the stand before
+                                moving.
+                            </p>
+                            <div class="project-highlights">
+                                <h4>Key Implementations:</h4>
+                                <ul>
+                                    <li>Sensor-based safety control logic prevents deployment while the vehicle is in
+                                        motion.</li>
+                                    <li>Programmed control routines in Arduino Embedded C linked with Hall-effect
+                                        sensors and actuator controllers.</li>
+                                    <li>Documented full circuit schematics, wiring layouts, and component
+                                        specifications.</li>
+                                </ul>
+                            </div>
+                            <div class="project-tags">
+                                <span>Arduino</span>
+                                <span>Embedded C</span>
+                                <span>Sensors</span>
+                                <span>SolidWorks</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Data Analytics -->
+                    <div class="project-card card-green">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-chart-pie project-icon"></i>
+                            <div class="project-badge">SQL / Python / BI</div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Business Analytics System</h3>
+                            <p class="project-description">
+                                Designed and implemented a complete relational database representing transactional
+                                retail environments and built a business intelligence tracking dashboard.
+                            </p>
+                            <div class="project-highlights">
+                                <h4>Key Implementations:</h4>
+                                <ul>
+                                    <li>Designed a relational SQL schema with 15 tables and enforced key constraints.
+                                    </li>
+                                    <li>Used Python (Faker library) to generate and ingest 10,000+ realistic transaction
+                                        and sales records.</li>
+                                    <li>Crafted advanced analytics queries to output sales patterns, inventory metrics,
+                                        and customer segments.</li>
+                                </ul>
+                            </div>
+                            <div class="project-tags">
+                                <span>MySQL</span>
+                                <span>Python</span>
+                                <span>Faker</span>
+                                <span>Microsoft Excel</span>
+                                <span>Power BI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Information Column -->
+                    <div class="contact-info-col">
+                        <h3 class="contact-heading">Let's discuss how I can add value to your team.</h3>
+                        <p class="contact-text">
+                            I am actively seeking career opportunities in core engineering, automation, and data analyst
+                            roles. Feel free to reach out via phone, email, or social media!
+                        </p>
+
+                        <div class="contact-details-list">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon icon-cyan"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email Me</span>
+                                    <a href="mailto:suryaaa2624@gmail.com" class="detail-link">suryaaa2624@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon icon-green"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Call / WhatsApp</span>
+                                    <a href="tel:+918870005271" class="detail-link">(+91) 8870005271</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon icon-blue"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-val">Chennai, Tamil Nadu, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-circles">
+                            <a href="https://www.linkedin.com/in/surya-s-730993317/" target="_blank"
+                                rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-circle linkedin">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/Surya2426" target="_blank" rel="noopener noreferrer"
+                                aria-label="GitHub Profile" class="social-circle github">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-col">
+                        <form id="portfolio-contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" class="form-control" placeholder="Name..." required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" class="form-control" placeholder="Email..."
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-subject">Subject</label>
+                                <input type="text" id="form-subject" class="form-control" placeholder="Inquiry about..."
+                                    required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" class="form-control" rows="5"
+                                    placeholder="Your message here..." required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gradient btn-full">
+                                Send Message <i class="fa-regular fa-paper-plane icon-right"></i>
+                            </button>
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; <span id="current-year">2026</span> Surya S. All Rights Reserved.</p>
+            <p class="design-credit">Designed & Engineered with <i class="fa-solid fa-heart text-gradient-cyan"></i></p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
